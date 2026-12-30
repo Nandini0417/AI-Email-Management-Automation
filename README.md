@@ -43,6 +43,7 @@ The system consists of two separate n8n workflows.
 
 ![AI Email Approval Workflow](workflow-2-email-approval-execution.png)
 
+
 ## Technologies Used
 
 - n8n – Workflow automation
