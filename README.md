@@ -37,11 +37,11 @@ The system consists of two separate n8n workflows.
 
 ### Workflow 1 – AI Email Management
 
-![AI Email Management Workflow](screenshots/workflow-1-email-management.png)
+![AI Email Management Workflow](workflow-1-email-management-execution.png)
 
 ### Workflow 2 – AI Email Approval & Draft Automation
 
-![AI Email Approval Workflow](screenshots/workflow-2-email-approval.png)
+![AI Email Approval Workflow](workflow-2-email-approval-execution.png)
 
 ## Technologies Used
 
